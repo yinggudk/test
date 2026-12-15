@@ -8,6 +8,7 @@ pip install mne numpy scipy
 - Preprocessing
 - Visualization
 - ML/AI
+- add test 1
 
 
 ## Author
