@@ -9,7 +9,8 @@ pip install mne numpy scipy
 - Visualization
 - ML/AI
 - add test 1
-
+- add f1
+- add f2 
 
 ## Author
 Ying Gu
