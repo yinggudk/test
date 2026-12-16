@@ -17,6 +17,8 @@ pip install mne numpy scipy
 -78
 -9
 
+- add f1
+- add f2 
 
 ## Author
 Ying Gu
