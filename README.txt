@@ -11,6 +11,10 @@ pip install mne numpy scipy
 - add test 1
 - add test 2
 - add test 3
+- 4
+- 5
+- 6
+-78
 
 
 ## Author
